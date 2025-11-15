@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ExpenseBuddy</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 class="title">ExpenseBuddy</h1>
+
+        <div class="card input-card">
+            <h2>Add Expense</h2>
+
+            <div class="input-group">
+                <label>Category</label>
+                <select id="category-select">
+                    <option value="Food & Beverage">Food & Beverage</option>
+                    <option value="Rent">Rent</option>
+                    <option value="Transport">Transport</option>
+                    <option value="Relaxing">Relaxing</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Amount</label>
+                <input type="number" id="amount-input" placeholder="Enter amount">
+            </div>
+
+            <div class="input-group">
+                <label>Date</label>
+                <input type="date" id="date-input">
+            </div>
+
+            <button id="add-btn" class="btn">Add Expense</button>
+        </div>
+
+        <div class="card table-card">
+            <h2>Expenses List</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Amount (₹)</th>
+                        <th>Date</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+
+                <tbody id="expense-table-body"></tbody>
+
+                <tfoot>
+                    <tr>
+                        <td>Total:</td>
+                        <td id="total-amount">0</td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

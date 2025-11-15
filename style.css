@@ -1,0 +1,133 @@
+/* ------------------ Global ------------------ */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1c1f27, #232a34);
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.title {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 25px;
+    color: #61dafb;
+    font-weight: 600;
+}
+
+/* ------------------ Cards ------------------ */
+.card {
+    backdrop-filter: blur(12px);
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* ------------------ Inputs ------------------ */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.15);
+    color: #fff;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    background: rgba(255, 255, 255, 0.22);
+    transform: scale(1.02);
+}
+
+/* ------------------ Button ------------------ */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #61dafb;
+    color: #000;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.btn:hover {
+    background: #7ee3ff;
+    transform: translateY(-3px);
+}
+
+/* ------------------ Table ------------------ */
+.table-card table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+thead th {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 12px;
+    font-weight: 600;
+}
+
+tbody td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transition: 0.3s;
+}
+
+/* ------------------ Delete Button ------------------ */
+.delete-btn {
+    background: #ff4d4d;
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.25s;
+}
+
+.delete-btn:hover {
+    background: #ff7070;
+    transform: scale(1.06);
+}
+
+/* ------------------ Footer Total ------------------ */
+tfoot td {
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
